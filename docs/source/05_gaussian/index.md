@@ -10,6 +10,7 @@
 | 3 | DMCの構造最適化と配座探索 | DMCのOpt+Freq，cis-cis，cis-trans，trans-transの比較 |
 | 4 | Li<sup>+</sup>-DMCの配位エネルギー | cis-cis，cis-transへの配位の比較 |
 | 5 | 溶媒効果（SMD）と電子状態の解析 | C=O振動数，HOMO/LUMO，イオン化ポテンシャル・電子親和力 |
+| 6 | 参考書籍・URL | ― |
 
 ```{note}
 本章の計算レベルは，特に断りのない限り **ωB97X-D/6-311+G(2d,p)** で統一する。
@@ -24,4 +25,5 @@
 03_dmc_conformer.md
 04_li_coordination.md
 05_solvation.md
+06_references.md
 ```

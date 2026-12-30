@@ -124,12 +124,3 @@ DMC cis-cis Opt+Freq           ← タイトル（自由記述）
 | チェックポイントファイル | `.chk` | 波動関数などを含む計算結果。バイナリ形式。分子軌道の描画などに必要 |
 | フォーマット済みチェックポイントファイル | `.fchk`，`.fch` | `formchk`で`.chk`をテキストに変換したもの。異なるOS間でやり取りできる |
 | Cubeファイル | `.cube`，`.cub` | 分子軌道や電子密度の3次元データ |
-
-
-## 7. 参考資料
-- [Gaussian 16 マニュアル（キーワード一覧）](https://gaussian.com/keywords/)
-- [Winmostar チュートリアル](https://winmostar.com/jp/tutorials/index.html)
-- 静電ポテンシャル（ESP）：[http://sobereva.com/443](http://sobereva.com/443)
-- ESPを記述子として使う：[http://sobereva.com/337](http://sobereva.com/337)，[http://sobereva.com/601](http://sobereva.com/601)
-- Fukui関数：[http://sobereva.com/767](http://sobereva.com/767)，[Fitting by NBO](http://sobereva.com/502)
-- NBO：[http://sobereva.com/767](http://sobereva.com/767)
