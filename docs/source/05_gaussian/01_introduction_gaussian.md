@@ -127,6 +127,9 @@ DMC cis-cis Opt+Freq           ← タイトル（自由記述）
 
 
 ## 7. 参考資料
-- 林 慶浩・川内 進，「実験化学者のための量子化学計算入門 ～GaussViewによるGaussian計算の設定と実行～」
 - [Gaussian 16 マニュアル（キーワード一覧）](https://gaussian.com/keywords/)
 - [Winmostar チュートリアル](https://winmostar.com/jp/tutorials/index.html)
+- 静電ポテンシャル（ESP）：[http://sobereva.com/443](http://sobereva.com/443)
+- ESPを記述子として使う：[http://sobereva.com/337](http://sobereva.com/337)，[http://sobereva.com/601](http://sobereva.com/601)
+- Fukui関数：[http://sobereva.com/767](http://sobereva.com/767)，[Fitting by NBO](http://sobereva.com/502)
+- NBO：[http://sobereva.com/767](http://sobereva.com/767)
